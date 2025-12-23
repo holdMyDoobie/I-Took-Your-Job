@@ -1,0 +1,8 @@
+{
+  "method": "ntfy",
+  "checkInterval": 300,
+  "filters": {
+    "commitment": "26 - Temps plein - TP"
+  },
+  "topic": "sqdc-temps-plein"
+}
